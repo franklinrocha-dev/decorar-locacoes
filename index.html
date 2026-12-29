@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decorar Locações | Locação de objetos para festas em Aracaju</title>
+<meta name="description" content="Bastidores, suportes, peças iluminadas, rústicas e temáticas para alugar. Loja na Av. Hermes Fontes, 649, Aracaju.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#e8e6e0">
+<meta property="og:title" content="Decorar Locações: a festa sai do papel">
+<meta property="og:description" content="Escolha o tema, monte a sua lista e peça pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://franklinrocha-dev.github.io/decorar-locacoes/">
+<meta property="og:image" content="https://franklinrocha-dev.github.io/decorar-locacoes/assets/capa.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 28C6 20 3 15 3 10a6.5 6.5 0 0 1 13-2 6.5 6.5 0 0 1 13 2c0 5-3 10-13 18z' fill='none' stroke='%23c4252e' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=11">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Decorar Locações, início">Decorar<small>locação para festas</small></a>
+  <nav><a href="#lista">Monte sua lista</a><a href="#loja">A loja</a></nav>
+  <a class="botao mini" data-zap="Olá! Vim pelo site e quero alugar peças para a minha festa.">WhatsApp</a>
+</header>
+<canvas id="cena" aria-hidden="true"></canvas>
+<main>
+  <section class="cena abre" id="inicio"><div class="preso">
+    <h1>A festa sai<br>do papel.</h1>
+    <div class="texto sub"><p>Locação de objetos para festas em Aracaju. Você traz a ideia, a gente tem as peças.</p>
+    <a class="botao" href="#lista">Montar minha lista</a></div>
+  </div></section>
+
+  <section class="cena"><div class="preso"><div class="texto">
+    <h2>Começa num rabisco</h2>
+    <p>Um tema, uma data e uma ideia na cabeça. É só disso que você precisa para começar.</p>
+  </div></div></section>
+
+  <section class="cena longa"><div class="preso"><div class="texto">
+    <h2>Aí as peças ganham volume</h2>
+    <p>Bastidores, suportes para bolo e doces, peças iluminadas e rústicas. Tudo para alugar, montar e fotografar.</p>
+  </div></div></section>
+
+  <section class="cena"><div class="preso"><div class="texto">
+    <h2>Escolha o tema e veja a cor mudar</h2>
+    <div class="temas" role="group" aria-label="Temas"></div>
+    <p class="menor">Tem também princesas, bobbie goods, toy story e outros. Pergunte pelo seu.</p>
+    <button type="button" class="linha apaga" aria-pressed="false">Apagar a luz</button>
+    <p class="menor dica">Toque nos balões para estourar e arraste para girar o cenário.</p>
+  </div></div></section>
+
+  <section class="cena longa" id="lista"><div class="preso"><form class="texto painel">
+    <h2>Monte sua lista</h2>
+    <p class="menor">Toque para colocar ou tirar da cena.</p>
+    <div class="pecas" role="group" aria-label="Peças"></div>
+    <label class="data">Data da festa <input type="date" name="data"></label>
+    <p class="recado" aria-live="polite"></p>
+    <div class="acoes"><button class="botao">Enviar pelo WhatsApp</button><button type="button" class="linha foto">Guardar foto da festa</button></div>
+  </form></div></section>
+
+  <section class="loja" id="loja">
+    <div class="miolo">
+      <h2>Venha escolher de perto</h2>
+      <div class="colunas">
+        <div>
+          <p class="grande">Av. Hermes Fontes, 649<br>São José, Aracaju</p>
+          <a class="botao claro" href="https://www.google.com/maps/search/?api=1&query=Decorar+loca%C3%A7%C3%B5es+Av.+Hermes+Fontes+649+Aracaju" target="_blank" rel="noopener">Ver como chegar</a>
+        </div>
+        <dl>
+          <div><dt>Segunda a sexta</dt><dd>9h às 18h</dd></div>
+          <div><dt>Sábado</dt><dd>9h às 13h</dd></div>
+          <div><dt>Como receber</dt><dd>Retirada na loja ou entrega</dd></div>
+          <div><dt>Telefone</dt><dd><a href="tel:+5579998405932">(79) 99840-5932</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/decorar.locacoes/" target="_blank" rel="noopener">@decorar.locacoes</a></dd></div>
+        </dl>
+      </div>
+      <figure>
+        <blockquote>“peças em ótimo estado, variedade impecável”</blockquote>
+        <figcaption>De uma avaliação no Google, onde a loja tem nota 5,0 em 43 avaliações.</figcaption>
+      </figure>
+      <div class="fim">
+        <h2>Qual é a próxima festa?</h2>
+        <a class="botao claro" data-zap="Olá! Vim pelo site e quero alugar peças para a minha festa.">Chamar no WhatsApp</a>
+      </div>
+      <p class="nota">Prévia feita pela <a href="https://arvetor.com.br" target="_blank" rel="noopener">Arvetor</a>. O cenário em 3D é uma ilustração: as fotos das peças e o logo oficial entram na versão final.</p>
+    </div>
+  </section>
+</main>
+<script src="site.js?v=11" defer></script>
+</body>
+</html>
